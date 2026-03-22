@@ -21,3 +21,10 @@ When initializing this project:
 2. Set up version control (`git init`)
 3. Create project configuration files (package.json, pyproject.toml, etc.)
 4. Update this file with relevant build/test/lint commands and architecture details
+
+## Active Technologies
+- Python 3.11+ + langchain-core, langchain-ollama, langchain-openai, langgraph (002-langchain-refactor)
+- N/A (内存消息历史) (002-langchain-refactor)
+
+## Recent Changes
+- 002-langchain-refactor: Added Python 3.11+ + langchain-core, langchain-ollama, langchain-openai, langgraph
